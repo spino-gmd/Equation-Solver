@@ -1,0 +1,59 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main {
+    flex-grow: 1;
+    min-width: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url(assets/math-image.jpg);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+}
+
+header {
+    text-align: center;
+    padding: 12px;
+    font-size: 18px;
+    color:#ffffff;
+    background-color: #000000
+}
+
+#interact {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffffff;
+    text-align: center;
+    padding: 30px;
+    height: 50%;
+    width: 50%;
+    border-radius: 12px;
+    box-shadow: 5px 5px #0000008a
+}
+
+.dec {
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+#example {
+    padding: 5px;
+}
+
+footer {
+    text-align: center;
+    background-color: #000000;
+    color: #ffffff;
+    padding: 8px;
+}

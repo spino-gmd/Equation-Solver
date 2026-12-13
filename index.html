@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Equation Solver</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+
+        <header>
+            <h1>Quadratic Equation Solver</h1>
+        </header>
+
+        <main>
+            <section id="interact">
+                <div id="initial-data">
+                    <p>Type the equation's coefficients and them press the button.</p>
+
+                    <p><br></p>
+
+                    <span>Example:
+                    <span class="dec">3</span>x²
+                    <span class="dec">-4</span>x
+                    <span class="dec">+5 <br></span>
+                    </span>
+
+                    <p><br></p>
+                    
+                    <input type="number" name="2degree" id="2degree" placeholder="a">
+                    <label for="2degree">x²</label>
+                    <input type="number" name="1degree" id="1degree" placeholder="b">
+                    <label for="1degree">x</label>
+                    <input type="number" name="0degree" id="0degree" placeholder="c">
+
+                    <p><br></p>
+
+                    <input type="button" value="Calculate" onclick="solve">
+
+                </div>
+
+                <div id="results">
+                    <p id="res-msg"></p>
+                    <p id="equation-x"></p>
+                </div>
+            </section>
+        </main>
+
+        <footer><p>&copy; 2026 Davi Goulart </p></footer>
+
+        <script src="script.js"></script>
+        
+    </body>
