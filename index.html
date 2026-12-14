@@ -23,13 +23,13 @@
 
                     <span>Example:
                     <span class="dec">3</span>x²
-                    <span class="dec">-4</span>x
-                    <span class="dec">+5 <br></span>
+                    <span class="dec">-4</span>x +
+                    <span class="dec">5 <br></span>
                     </span>
 
                     <p><br></p>
                     
-                    <input type="number" name="2degree" id="2degree" placeholder="a">
+                    <input type="number" name="2degree" id="2degree" placeholder="a" min="1">
                     <label for="2degree">x²</label>
                     <input type="number" name="1degree" id="1degree" placeholder="b">
                     <label for="1degree">x</label>
@@ -37,13 +37,14 @@
 
                     <p><br></p>
 
-                    <input type="button" value="Calculate" onclick="solve">
+                    <input type="button" value="Calculate" onclick="solve()">
+
+                    <p><br></p>
 
                 </div>
 
                 <div id="results">
                     <p id="res-msg"></p>
-                    <p id="equation-x"></p>
                 </div>
             </section>
         </main>

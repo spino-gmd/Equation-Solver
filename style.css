@@ -26,11 +26,12 @@ header {
     padding: 12px;
     font-size: 18px;
     color:#ffffff;
-    background-color: #000000
+    background-color: #242222
 }
 
 #interact {
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
     background-color: #ffffff;
@@ -53,7 +54,7 @@ header {
 
 footer {
     text-align: center;
-    background-color: #000000;
+    background-color: #242222;
     color: #ffffff;
     padding: 8px;
 }
